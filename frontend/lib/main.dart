@@ -365,7 +365,9 @@ class _OverviewPageState extends State<OverviewPage> {
           const Text('UM PASSO DE CADA VEZ', style: TextStyle(color: NorteColors.wine, fontSize: 11, fontWeight: FontWeight.w800, letterSpacing: 1.5)),
           const Spacer(),
           const Icon(Icons.auto_awesome_rounded, color: NorteColors.rose, size: 19)
-              .animate(onPlay: (c) => c.repeat(reverse: true))
+              // Pulsa uma vez e volta. Animação infinita travava os testes (pumpAndSettle)
+              // e gastava bateria com a tela parada.
+              .animate(onComplete: (c) => c.reverse())
               .scale(
                 begin: const Offset(1, 1),
                 end: const Offset(1.12, 1.12),
