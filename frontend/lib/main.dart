@@ -283,7 +283,7 @@ class _OverviewPageState extends State<OverviewPage> {
     if (objetivo == null) {
       return;
     }
-    await Navigator.of(context).push(NortePageRoute<void>(
+    await Navigator.of(context).push(NortePageRoute<Object?>(
       page: PlanoPage(
         auth: widget.auth,
         api: widget.tarefasApi,
@@ -523,7 +523,7 @@ class _GoalsPageState extends State<GoalsPage> {
   }
 
   void _abrirPlano(Objetivo item) {
-    Navigator.of(context).push(NortePageRoute<void>(
+    Navigator.of(context).push(NortePageRoute<Object?>(
       page: PlanoPage(
         auth: widget.auth,
         api: widget.tarefasApi,
