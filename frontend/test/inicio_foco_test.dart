@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:norte_app/auth/auth_controller.dart';
 import 'package:norte_app/conversa/conversa_page.dart';
