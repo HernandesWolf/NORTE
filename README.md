@@ -1,7 +1,7 @@
 <!-- NORTE • README | atualizado em 10/11/2026 -->
 
 <p align="center">
-  <img src="assets/images/NORTE_%20Seu%20Guia%20para%20uma%20Vida%20com%20Sentido.png" alt="NORTE — Seu tempo. Sua história. Seu caminho." width="100%" />
+  <img src="assets/images/NORTE_%20Seu%20Guia%20para%20uma%20Vida%20com%20Sentido.png" alt="NORTE — Seu tempo. Sua história. Seu caminho." width="640" />
 </p>
 
 <h1 align="center">NORTE</h1>
