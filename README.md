@@ -1,4 +1,4 @@
-<!-- NORTE • README | atualizado em 10/11/2026 -->
+<!-- NORTE • README | atualizado em 14/12/2026 -->
 
 <p align="center">
   <img src="assets/images/NORTE_%20Seu%20Guia%20para%20uma%20Vida%20com%20Sentido.png" alt="NORTE — Seu tempo. Sua história. Seu caminho." width="640" />
@@ -111,7 +111,7 @@ Voz, aplicativo web independente em Next.js, pagamentos, gestão financeira, com
 
 ## Estado real do desenvolvimento
 
-**Atualização de 10/11/2026:** a integração de conversa com IA (Groq e Gemini), tarefas por objetivo e plano de 7 dias foi incorporada à branch `main`. O GitHub Actions executou com sucesso os testes do backend (Maven), a análise estática do Flutter e os testes do Flutter nesta versão integrada. Consulte o [histórico de CI](https://github.com/HernandesWolf/NORTE/actions/workflows/ci.yml) para acompanhar execuções futuras.
+**Atualização de 14/12/2026:** além da integração de conversa com IA (Groq e Gemini), tarefas por objetivo e plano de 7 dias já na `main`, o repositório ganhou a preparação de implantação gratuita — `render.yaml`, workflow manual de APK Android assinado (`.github/workflows/android-apk.yml`) e os guias em `docs/` (implantação, assinatura e checklist de liberação). Isso é preparação, não implantação: nenhum serviço foi criado/validado ainda e os bloqueadores do checklist seguem pendentes. Consulte o [histórico de CI](https://github.com/HernandesWolf/NORTE/actions/workflows/ci.yml) para acompanhar execuções.
 
 O NORTE já possui um backend com autenticação, check-in diário, objetivos, tarefas com plano de 7 dias e conversa com IA (com limite de uso por pessoa), e um aplicativo Flutter conectado a todos esses fluxos. A conversa com IA vem **desligada por padrão** e, para o desenvolvimento, pode usar um plano gratuito de provedor (veja "Ativar a conversa com IA"). Perfil/memória e a gestão de privacidade ainda não existem. **Ainda não é um produto pronto para uso público ou para armazenar dados reais.**
 
@@ -426,6 +426,10 @@ A transição está sendo preparada para manter custo mensal inicial de **R$ 0**
 - [Escuta e acolhimento](docs/norte-escuta.svg)
 - [Clareza e prioridades](docs/norte-clareza.svg)
 - [Privacidade](docs/norte-privacidade.svg)
+
+## Licença
+
+A licença de uso e distribuição ainda será definida pelo fundador. Até lá, o código público serve como vitrine do desenvolvimento e não concede automaticamente direitos de reutilização comercial.
 
 ## Contribuição
 
